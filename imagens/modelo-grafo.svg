@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="360" viewBox="0 0 920 360" font-family="Arial, sans-serif">
+  <rect width="920" height="360" fill="#ffffff"/>
+  <defs>
+    <marker id="seta" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 Z" fill="#444444"/>
+    </marker>
+  </defs>
+  <line x1="210" y1="180" x2="390" y2="180" stroke="#444444" stroke-width="2" marker-end="url(#seta)"/>
+  <line x1="560" y1="150" x2="700" y2="95" stroke="#444444" stroke-width="2" marker-end="url(#seta)"/>
+  <line x1="560" y1="210" x2="700" y2="265" stroke="#444444" stroke-width="2" marker-end="url(#seta)"/>
+  <text x="300" y="160" text-anchor="middle" font-size="17" fill="#222222">OUVIU {nota, vezes}</text>
+  <text x="640" y="105" text-anchor="middle" font-size="17" fill="#222222">DO_ARTISTA</text>
+  <text x="640" y="265" text-anchor="middle" font-size="17" fill="#222222">DO_GENERO</text>
+  <circle cx="130" cy="180" r="78" fill="#4c8bf5"/>
+  <circle cx="475" cy="180" r="82" fill="#f2994a"/>
+  <circle cx="785" cy="82" r="72" fill="#27ae60"/>
+  <circle cx="785" cy="282" r="72" fill="#9b51e0"/>
+  <text x="130" y="174" text-anchor="middle" font-size="22" font-weight="bold" fill="#ffffff">Usuario</text>
+  <text x="130" y="202" text-anchor="middle" font-size="15" fill="#ffffff">id, nome</text>
+  <text x="475" y="174" text-anchor="middle" font-size="22" font-weight="bold" fill="#ffffff">Musica</text>
+  <text x="475" y="202" text-anchor="middle" font-size="15" fill="#ffffff">id, titulo</text>
+  <text x="785" y="78" text-anchor="middle" font-size="21" font-weight="bold" fill="#ffffff">Artista</text>
+  <text x="785" y="104" text-anchor="middle" font-size="15" fill="#ffffff">nome</text>
+  <text x="785" y="278" text-anchor="middle" font-size="21" font-weight="bold" fill="#ffffff">Genero</text>
+  <text x="785" y="304" text-anchor="middle" font-size="15" fill="#ffffff">nome</text>
+</svg>
