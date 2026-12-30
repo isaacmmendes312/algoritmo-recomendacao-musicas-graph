@@ -1,6 +1,6 @@
 # Algoritmo de Recomendação de Músicas com Base em Grafos
 
-Projeto do bootcamp Neo4j Certification da DIO: modelar usuários, músicas,
+Projeto do Neo4j Certification: modelar usuários, músicas,
 artistas e gêneros como um grafo, desenhado no Arrows.app, e usar as
 conexões entre eles para recomendar músicas.
 
